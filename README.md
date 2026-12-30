@@ -59,8 +59,8 @@ If MongoDB is down, bookings and the human queue still work, because both are in
 You need Python 3.11 or newer and free accounts at Google AI Studio, Neon, MongoDB Atlas and LangSmith.
 
 ```powershell
-git clone https://github.com/pranav-582/Voice-AI-Agent.git
-cd Voice-AI-Agent
+git clone https://github.com/pranav-582/Voice-AI-Agent-demo-.git
+cd Voice-AI-Agent-demo-
 python -m venv .venv
 .venv\Scripts\activate          # macOS or Linux: source .venv/bin/activate
 pip install -r requirements.txt
